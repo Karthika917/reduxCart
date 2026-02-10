@@ -1,0 +1,29 @@
+current page(cp) = 1
+products per page(ppp) = 10
+
+products - (0,29)
+
+products.slice(0,10)
+ 
+endindex = cp*ppp = 10
+startindex = endindex - ppp = 10-10=0
+==========================================
+current page(cp) = 2
+products per page(ppp) = 10
+
+products[] - 0-29
+
+products.slice(10,20)
+ 
+endindex = cp*ppp = 10
+startindex = endindex - ppp = 20-10=10
+============================================
+current page(cp) = 3
+products per page(ppp) = 10
+
+products[] - 0-29
+
+products.slice(20,30)
+ 
+endindex = cp*ppp = 20
+startindex = endindex - ppp = 30-10=20

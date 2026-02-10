@@ -70,7 +70,7 @@ function Cart(){
         <div className="col-sm-12 col-md-4"> 
            {/* cart total */}
            <div className="p-2 border border-3 shadow">
-            <h4>Total Products : <span className="text-ptimary">{cart?.length}</span></h4>
+            <h4>Total Products : <span className="text-primary">{cart?.length}</span></h4>
             <h4>Total Price : <span className="text-success">
             {
               cart?.reduce((prev,item)=>prev+(item.quantity*item.price),0)

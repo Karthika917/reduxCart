@@ -14,7 +14,8 @@ const productSlice = createSlice({
         products : [],
         pending : false,
         error : "",
-        products2 : []
+        products2 : [],
+        currentPage : 1
 
     },
     reducers : {
@@ -27,7 +28,13 @@ const productSlice = createSlice({
             state.products= state.products2
         }
 
-       }
+       },
+    nextPage : (state)=>{
+        state.currentPage++
+    },
+    prevPage : (state)=>{
+        state.currentPage--
+    }
     },
 
     extraReducers:(builder)=>{
@@ -56,4 +63,4 @@ const productSlice = createSlice({
 )
 
 export default productSlice.reducer
-export const {searchProducts} = productSlice.actions
+export const {searchProducts,nextPage,prevPage} = productSlice.actions
